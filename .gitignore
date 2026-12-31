@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+*.apk
+*.apk-
+*.aab
+.DS_Store
+.idea/
+.vscode/
+*.iml
+**/tmp/**
+**/__pycache__/**
